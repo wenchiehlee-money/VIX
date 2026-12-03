@@ -75,7 +75,7 @@ jobs:
       id: sync_biztrends
       continue-on-error: true  # retried below on failure (e.g. biztrends.TW ref-lock race)
       if: steps.check_changes.outputs.changed == 'true'
-      uses: BetaHuhn/repo-file-sync-action@latest
+      uses: wenchiehlee/repo-file-sync-action@v1
       with:
         GH_PAT: ${{ secrets.REPO_FILE_SYNC_WENCHIEHLEE_MONEY }}
         CONFIG_PATH: .github/sync-money.yml
@@ -89,7 +89,7 @@ jobs:
 
     - name: Sync to downstream repos (retry)
       if: steps.sync_biztrends.outcome == 'failure'
-      uses: BetaHuhn/repo-file-sync-action@latest
+      uses: wenchiehlee/repo-file-sync-action@v1
       with:
         GH_PAT: ${{ secrets.REPO_FILE_SYNC_WENCHIEHLEE_MONEY }}
         CONFIG_PATH: .github/sync-money.yml
