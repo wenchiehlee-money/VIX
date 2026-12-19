@@ -1,5 +1,11 @@
 # Global VIX Data Collector
 
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [近期數值](current_vix.csv) · [波動率採集](collect_vix_data.py)
+
+## 專案說明
+
 ![Update VIX Data Daily](https://github.com/wenchiehlee-money/VIX/actions/workflows/update-vix-data.yml/badge.svg)
 
 📊 **[點此查看：台指 VIX 互動式趨勢圖](https://wenchiehlee-money.github.io/VIX/)**
